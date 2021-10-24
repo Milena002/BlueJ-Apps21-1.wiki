@@ -60,11 +60,11 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 ### Student Testing
 
-*To be replaced by students own screen shot including the students own details*   
+*My student details with completed stage 2:*   
 
-![Enrolments Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage2.jpg)    
+![Enrolments Tests Stage 1](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app211-enrollments/tests/screenshot%20with%20completed%20connected%20course%20to%20module.jpg)    
 
-*To be replaced by links to the students own text files*        
+*Links to my text files*        
 
 [Tests Stage 1](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app211-enrollments/tests/Tests01.txt)
 [Tests Stage 2](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app211-enrollments/tests/test2.txt)
