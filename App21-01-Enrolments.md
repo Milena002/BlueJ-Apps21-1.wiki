@@ -31,11 +31,11 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 | BB1DSC1 | BSc Data Science |
 | BB1BMI1 | BSc Business Management and Information Technology |
 
-*To be replaced by students own screen shot*   
+*This is my screenshot from stage 1: *   
 
 ![Enrolments Tests Stage 1](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app211-enrollments/tests/test1photo.jpg)    
 
-*To be replaced by a link to the students own text file*  
+*This is my test with stage 1:*  
 
 [Tests Stage 1](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app211-enrollments/tests/Tests01.txt)
 
