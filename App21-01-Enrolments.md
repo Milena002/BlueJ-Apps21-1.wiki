@@ -64,7 +64,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 ![Enrolments Tests Stage 1](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app211-enrollments/tests/screenshot%20test%20stage%202.png)    
 
-*Links to my text files*        
+*Links to my both text files*        
 
 [Tests Stage 1](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app211-enrollments/tests/Tests01.txt)
 [Tests Stage 2](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app211-enrollments/tests/test2.txt)
