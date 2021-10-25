@@ -33,7 +33,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 *This is my screenshot from stage 1: *   
 
-![Enrolments Tests Stage 1](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app211-enrollments/tests/test1photo.jpg)    
+![Enrolments Tests Stage 1](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app211-enrollments/tests/screenshot.png)    
 
 *This is my test with stage 1:*  
 
