@@ -60,7 +60,7 @@ The following tests should be carried out first without any coding:-
 7. Set a value for the ModuleMark
 8. Add a ModuleMark to a student
 9. Print out the Transcript.
-
+(https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app212-grades/tests/testing%20stage%201.png)
 ## Testing Stage 2
 You will see that the Student class cannot print out grades, module details or marks.  
 
