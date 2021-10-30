@@ -61,6 +61,7 @@ The following tests should be carried out first without any coding:-
 8. Add a ModuleMark to a student
 9. Print out the Transcript.
 ![Enrolments Tests Stage 1](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app212-grades/tests/testing%20stage%201.png)
+[Tests Stage 1](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app212-grades/tests/testing%20stage%201.txt)
 ## Testing Stage 2
 You will see that the Student class cannot print out grades, module details or marks.  
 
@@ -80,7 +81,7 @@ The text file should be stored in the repository, and a link to that file added 
 
 <em>To be added by the student</em>
 
-[Link to the Terminal Window Tests Stage 1]()     
+[Link to the Terminal Window Tests Stage 1](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app212-grades/tests/testing%20stage%201.txt)     
 [Link to the Terminal Window Tests Stage 2]()
 
 ## Real Marking System
