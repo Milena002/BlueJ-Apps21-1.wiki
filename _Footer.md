@@ -4,7 +4,7 @@
 ## Course: BSc (Hons) Computing and Web Development
 ## CO452 Lesson: Fri (15:00 Derek)
 ### App21-01-Enrollments
-### App21-02-Grades
+### App21-02-Grades https://github.com/Milena002/BlueJ-Apps21-1/wiki/App21-02-Grades
 ### App21-03-Products
 ### App21-04-Stock
 ### App21-05-Songs
