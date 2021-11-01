@@ -92,10 +92,8 @@ The text file should be stored in the repository, and a link to that file added 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
-
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. This application needs to be limited to 4 modules as new modules can be added all the time, but this does not agree with the final grade for the course as in the code the grade point average is divided by 4.
+2. This application has no code, in case the grade for a particular module is <40%, the module should fail, as well as the course. And here it turns out that you can pass the course even with a failed module, which is a mistake.
+3. This application does not have a user interface.
+4. Student grades cannot be changed.
+5. The application still has the same modules, it is impossible to modify them in the case of a different course.
