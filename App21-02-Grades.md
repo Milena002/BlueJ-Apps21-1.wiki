@@ -90,9 +90,18 @@ The text file should be stored in the repository, and a link to that file added 
 ![BNU-CMS](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/bnu-cms.jpg)
 
 ## Additional testing:
-1. Testing that if any module has not been passed (mark < 40) thenthere can be no overall course mark or grade.
+1. Testing that if any module has not been passed (mark < 40) then there can be no overall course mark or grade.
 2. All marks should be 0 to 100, what happens if a mark of 200 is entered?
 3. What happens if a 5th module is added to a course?
+ 
+I did also additional testing (with screenshot) what happened if:
+1) mark is<40 ( module and course should be not completed if I added mark < 40 as 'not passed', but here is completed, so we need to add limitations)
+2) If I entered 200%, App print this value as "NS" - (This is not a normal value, because we can use only range (0,100) ;
+3) If I add the 5th or 6th Module, these modules are normally added to the course (and should not, because this app should be limited by only 4 modules, because only when I have added 4 modules comes out the real average of the marks from this course.
+
+Here is a screenshot from my additional testing:
+
+![Grades Additional testing](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app212-grades/tests/additional%20testing.png)
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
