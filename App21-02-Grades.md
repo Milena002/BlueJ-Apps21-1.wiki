@@ -90,10 +90,9 @@ The text file should be stored in the repository, and a link to that file added 
 ![BNU-CMS](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/bnu-cms.jpg)
 
 ## Additional testing:
-1. Testing that if any module has not been passed (mark < 40) then
-2. there can be no overall course mark or grade.
-3. All marks should be 0 to 100, what happens if a mark of 200 is entered?
-4. What happens if a 5th module is added to a course?
+1. Testing that if any module has not been passed (mark < 40) thenthere can be no overall course mark or grade.
+2. All marks should be 0 to 100, what happens if a mark of 200 is entered?
+3. What happens if a 5th module is added to a course?
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
