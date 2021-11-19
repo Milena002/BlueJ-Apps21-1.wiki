@@ -67,8 +67,8 @@ Test stage 2 of your app by:-
 9. List all products whose stock levels are below a set level (in my case when <5)
 
 [A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app213-products/tests/testing%20stage%20-%201.txt)     
-[A Link to the Terminal Window Printout of Tests Stage 2]()     
-[A Link to the Terminal Window Printout of Tests Stage 3]()    
+[A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app213-products/tests/testing%20stage%202.txt)     
+[A Link to the Terminal Window Printout of Tests Stage 3](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app213-products/tests/testing%20stage%202.txt)    
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
