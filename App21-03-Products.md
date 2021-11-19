@@ -66,8 +66,6 @@ Test stage 2 of your app by:-
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
 
-<em>To be added by the student</em>
-
 [A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app213-products/tests/testing%20stage%20-%201.txt)     
 [A Link to the Terminal Window Printout of Tests Stage 2]()     
 [A Link to the Terminal Window Printout of Tests Stage 3]()    
