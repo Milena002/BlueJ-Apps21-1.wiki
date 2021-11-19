@@ -65,7 +65,9 @@ Test stage 2 of your app by:-
 7. Remove a product
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level (in my case when <5)
+
 *Here is my testing stage 2:*
+
 Steps 1-5:
 ![Product Tests](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app213-products/tests/Testing%20stage%202a.png)
 Steps 5-6:
