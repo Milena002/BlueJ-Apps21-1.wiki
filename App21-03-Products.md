@@ -20,7 +20,7 @@ The application must simulate the following features
 6. **Demo** selling different quantities of 10 products
 2. **Remove** a product from the stock list based on ID
 3. **Print** a list of products based on part of the product name
-4. **Print** a list of products whose stock levels are low
+4. **Print** a list of products whose stock levels are low (in my case when stock levels products < 5)
 
 The program must use an **ArrayList<Product>** so that there is no limit to how many products can be added to stock.
 There must also be a class (StockDemo) whose sole purpose is to demonstrate that the application can meet these requirements.  
@@ -64,7 +64,7 @@ Test stage 2 of your app by:-
 6. Selling different quantities (1-10) of 10 products
 7. Remove a product
 8. List all products that start with a phrase (e.g. "Samsung")
-9. List all products whose stock levels are below a set level
+9. List all products whose stock levels are below a set level (in my case when <5)
 
 [A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app213-products/tests/testing%20stage%20-%201.txt)     
 [A Link to the Terminal Window Printout of Tests Stage 2]()     
