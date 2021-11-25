@@ -42,6 +42,9 @@ The first feature that is required by the user is to be offered a menu of choice
 2. **Remove** Product by ID
 2. **Print** all the products 
 3. **Quit** the application
+![Testing stage 1 basic requirements Image](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/testing%20stage%201a.png)
+![Testing stage 1 basic requirements Image](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/testing%20stage%201b.png)
+[Tests 1 to 4.txt](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/Testing%20stage%201a%2Cb%20with%20basic%20requirements.txt)
 
 ### Main Requirements
 
