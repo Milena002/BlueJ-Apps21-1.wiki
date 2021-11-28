@@ -58,11 +58,29 @@ You may want to use the **StockDemo** class to add more products to the stock to
 4. **Print** all the products in stock
 5. **Search** and print a list of products based on part of the product name
 6. **Low Stock** print a list of products whose stock levels are low (between 1 and 5)
-8. **Quit** the application     
+7. **Quit** the application     
+
+1. **Remove** find a product by id and remove it from stock list.
+![Main Requirements photo](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/testing%20stage%202a.png)
+2. **Buy** a quantity of product (between 1 and 10)
+![Main Requirements photo](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/testing%20stage%202b.png)
+3. **Sell** a quantity of product (between 1 and 10)
+![Main Requirements photo](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/testing%20stage%202c.png)
+4. **Print** all the products in stock
+![Main Requirements photo](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/testing%20stage%202d.png)
+5. **Search** and print a list of products based on part of the product name
+![Main Requirements photo](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/testing%20stage%202e.png)
+6. **Low Stock** print a list of products whose stock levels are low (between 1 and 5)
+7. **Quit** the application  
+![Main Requirements photo](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/testing%20stage%202f.png)
+
+[Main Requirements terminal window steps 1-4](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/new%20ts2-2.txt)
+[Main Requirements terminal window steps 5-7](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/new-ts%202-3.txt)
 
 ### Advanced Requirements
 1. **Re-Stock** Re-stock all the low stock items up to a set minimum level
-
+![Advanced Requirements photo](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/testing%20stage%202g.png)
+[Advanced Requirements terminal window](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/new-advanced.txt)
 ## Program Design
 ### UML: Use Case Diagram
 ![UML: Use Case Diagram](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/App04%20-%20Use%20Case%20Diagram.jpg)
