@@ -99,9 +99,12 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 4.txt](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/Testing%20stage%202%20-%20main%20requirements%20steps%201-4.txt)
-[Tests 5 to 7.txt](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/Testing%20Stage%202%20advanced%20requirements%205-7.txt)   
+[Tests 1 to 4.txt](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/Testing%20stage%202%20-%20main%20requirements%20steps%201-4.txt) 
+                                                                                                                                                             
+[Tests 5 to 7.txt](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/Testing%20Stage%202%20advanced%20requirements%205-7.txt) 
+  
 [Tests 7 to 10.txt](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/testing%20stage%202%20main%207-10.txt) 
+
 [Tests advanced re-stock 11.txt](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/testing%20stage%202%20advadnced%20restock.txt) 
 
 ## Evaluation (10  Marks)
