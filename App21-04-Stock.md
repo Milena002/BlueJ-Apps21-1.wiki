@@ -14,7 +14,8 @@ This application uses the **StockDemo**, **ProductList** and **Product** classes
 The **InputReader** class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
 
 ![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app215-stock/classes.jpg)
-
+## My window design
+![Window design] (https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/window.png)
 ## Requirements
 ### "Running" a Java Program 
 The application should be a standard Java Application with a **Program** class and a main() method which can be used without creating a Program object.
@@ -103,8 +104,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. No graphical user interface, With a graphical interface App, will look more representative and convincingly for users.
+2. The App4 in the future may include prices of products and returns of products.
+3. Should be more details of products e.g delivery, photos, reviews.
+4. The App does not save activities and selected options for example in other documents (like print, buy, re-stock etc.) - only in the terminal window.
+5. Finding a solution to broadcasting ID, without repeating and searching for empty numbers.
