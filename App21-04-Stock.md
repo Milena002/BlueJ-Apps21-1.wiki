@@ -58,7 +58,8 @@ You may want to use the **StockDemo** class to add more products to the stock to
 4. **Print** all the products in stock
 5. **Search** and print a list of products based on part of the product name
 6. **Low Stock** print a list of products whose stock levels are low (between 1 and 5)
-7. **Quit** the application     
+7. **Quit** the application 
+    
 
 1. **Remove** find a product by id and remove it from stock list.
 ![Main Requirements photo](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/testing%20stage%202a.png)
