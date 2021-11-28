@@ -85,22 +85,24 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Print products | "print" | 10 Products printed |  | |
-| 02 | Quit App | "quit" | Application ends |  | |
-| 03 | Add Product | "add", new ID and name | Product added |  | |
-| 04 | Add Product | "add", existing ID | Error Message |  | |
-| 05 | Remove Product | "remove", existing ID | Product Removed |  | |
-| 06 | Remove Product | "remove", non-existing ID | Error Message |  | |
-| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 |  | |
-| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |  | |
-| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |  | |
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |  | |
-| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
+| 01 | Print products | "print" | 10 Products printed | 10 Products printed | -|
+| 02 | Quit App | "quit" | Application ends | Application ends |- |
+| 03 | Add Product | "add", new ID and name | Product added | Product added |- |
+| 04 | Add Product | "add", existing ID | Error Message | Product with the same id added again | Should be used method which checking already existed id|
+| 05 | Remove Product | "remove", existing ID | Product Removed |Product removed  |- |
+| 06 | Remove Product | "remove", non-existing ID | Error Message | Error Message |Error message, because I used method checking existing product|
+| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 |  Stock increased by 4| -|
+| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 | Stock decreased by 4|- |
+| 09 | Search Products | "search", name = "Oppo" | Products that match "Oppo" | Product that match "Oppo" |- |
+| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | list of low stock products  | -|
+| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | list of product re-stocked by 1 |- |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 6.txt]()   
-[Tests 7 to 11.txt]()   
+[Tests 1 to 4.txt](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/Testing%20stage%202%20-%20main%20requirements%20steps%201-4.txt)
+[Tests 5 to 7.txt](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/Testing%20Stage%202%20advanced%20requirements%205-7.txt)   
+[Tests 7 to 10.txt](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/testing%20stage%202%20main%207-10.txt) 
+[Tests advanced re-stock 11.txt](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/testing%20stage%202%20advadnced%20re-stock.txt) 
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
