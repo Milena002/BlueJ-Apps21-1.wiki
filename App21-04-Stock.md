@@ -15,7 +15,7 @@ The **InputReader** class is there to assist simple user input in the terminal w
 
 ![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app215-stock/classes.jpg)
 ## My window design
-![Window design] (https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/window.png)
+![Window design](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/window.png)
 ## Requirements
 ### "Running" a Java Program 
 The application should be a standard Java Application with a **Program** class and a main() method which can be used without creating a Program object.
