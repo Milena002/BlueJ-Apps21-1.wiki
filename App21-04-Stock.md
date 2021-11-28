@@ -77,6 +77,7 @@ You may want to use the **StockDemo** class to add more products to the stock to
 ![Main Requirements photo](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/testing%20stage%202f.png)
 
 [Main Requirements terminal window steps 1-4](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/new%20ts2-2.txt)
+
 [Main Requirements terminal window steps 5-7](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app214-stock/tests/new-ts%202-3.txt)
 
 ### Advanced Requirements
