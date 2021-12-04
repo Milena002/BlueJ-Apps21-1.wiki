@@ -20,6 +20,12 @@ Your application should have the following features:-
 3.	List all the songs.
 4.	List all the songs over a given number of plays
 
+![tests](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app215-songs/tests/1step.png)
+![tests](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app215-songs/tests/2step.png)
+![tests](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app215-songs/tests/3step.png)
+
+Testing stage terminal window:
+(https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app215-songs/tests/testing%20stage.txt)
 ## Testing
 Your application should be capable of adding the following test data.
 
