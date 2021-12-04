@@ -9,7 +9,8 @@ If you get stuck, you may ask the tutor for no more than 5 minutes help which wi
 You have been asked to develop a Java console application called MusicApp that will prototype the basic features of a new application that might eventually compete with streaming music service as a Spotify.
 
 In this first version, your application should be able to store a list of songs.  Each song should be able to store the artist’s name, the song title together with the current number of times it has been played.
-#My window with objects:
+
+## My window with objects:
 ![window](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app215-songs/tests/my%20window.png)
 
 Your application should have the following features:-
