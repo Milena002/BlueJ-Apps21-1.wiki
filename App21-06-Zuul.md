@@ -1,16 +1,9 @@
 # App21-06: Zuul Game - Console Application
 *[IntelliJ Ultimate IDEA IJ-App06-Zuul Project](https://github.com/BNU-CO452/BlueJ-Apps)*
 
-## Description (10 Marks)
-*The student should write a description of their specific game, including how the game can be won or lost*     
-
-This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
-  
-* [Colossal Cave Adventure Short Play](https://www.youtube.com/watch?v=sfGrPM5Bxeo&ab_channel=FridayNightArcade)     
-* [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)      
-* [Colossal Cave Adventure Clone GitHub Repo](https://www.youtube.com/watch?v=UFu1WGJP6rQ&ab_channel=RedHatDeveloper)  
-* [GitHub Repository](https://github.com/tvall43/open-adventure)   
-* [Play the Game](https://grack.com/demos/adventure/)
+## Description (10 Marks)    
+I've choosen *Colossal Cave Adventure* which is adventure, console base, text game written by Will Crowther in 1972. Don Woods extended this game in 1976. This text adventure game is really important for history of computer games, because *Colossal Cave Adventure* was the first text adventure game and first game connected with commands. 
+![game photo](https://upload.wikimedia.org/wikipedia/en/thumb/8/86/Colossaladventure.gif/220px-Colossaladventure.gif)
 
 ## User Requirements (10 Marks)
 *The student should replace the general user requirements below with a full set of specific user requirements of their chosen game* 
