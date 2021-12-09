@@ -11,6 +11,8 @@ I've choosen *Colossal Cave Adventure* which is adventure, console base, text ga
 
 ![game photo](https://upload.wikimedia.org/wikipedia/en/thumb/8/86/Colossaladventure.gif/220px-Colossaladventure.gif)
 
+![game photo](https://www.cnet.com/a/img/yMHdgrOukuC4wJJgFe-L09lgslE=/1200x675/2017/05/30/115cc8ca-9e31-4cf4-bc86-7a296cfd713e/screen-shot-2017-05-30-at-10-29-12-am.png)
+
 ## User Requirements (10 Marks)
 
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  
