@@ -4,8 +4,11 @@
 ## Description (10 Marks)    
 I've choosen *Colossal Cave Adventure* which is adventure, console base, text game written by Will Crowther in 1972. Don Woods extended this game in 1976. This text adventure game is really important for history of computer games, because *Colossal Cave Adventure* was the first text adventure game and first game connected with commands.
 
--- To win you will need do every exercises and missions. 🍀 
--- To loose you need to play a task you have to do it wrong; blow up or wake up the drawers and get killed. ☠️ 
+➡️  To win you will need do every exercises and missions. 🍀 
+
+➡️ To loose you need to play a task you have to do it wrong; blow up or wake up the drawers and get killed. ☠️ 
+
+
 ![game photo](https://upload.wikimedia.org/wikipedia/en/thumb/8/86/Colossaladventure.gif/220px-Colossaladventure.gif)
 
 ## User Requirements (10 Marks)
