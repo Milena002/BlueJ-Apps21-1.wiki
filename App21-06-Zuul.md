@@ -24,7 +24,7 @@ Students can work in teams of 2 for this application.
 
 ## Zuul Locations (10 Marks)
 *The student should replace this simple diagram to show how all the locations in the new game connect*
-![Zuul Starting Locations]![game map](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app216-zuul/.idea/map.png)
+![Zuul Starting Locations](![game map](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app216-zuul/.idea/map.png))
 
 
 ## Software Design (20 Marks)
