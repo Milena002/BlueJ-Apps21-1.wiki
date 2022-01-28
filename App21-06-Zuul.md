@@ -2,16 +2,12 @@
 *[IntelliJ Ultimate IDEA IJ-App06-Zuul Project](https://github.com/BNU-CO452/BlueJ-Apps)*
 
 ## Description (10 Marks)    
-I've choosen *Colossal Cave Adventure* which is adventure, console base, text game written by Will Crowther in 1972. Don Woods extended this game in 1976. This text adventure game is really important for history of computer games, because *Colossal Cave Adventure* was the first text adventure game and first game connected with commands.
-
-➡️  To win you will need do every exercises and missions. 🍀 
-
-➡️ To loose you need to play a task you have to do it wrong; blow up or wake up the drawers and get killed. ☠️ 
+I came up with the game "SWEETS WORLD" because I am a candy lover and I don't know anyone who doesn't like getting sweets in the game! The game slightly refers to the fairy tale Hansel and Gretel written by the Brothers Grimm. The characters to choose from in this game are Hansel or Gretel. The task in this game is to go through locations, get sweets, and if someone gets through to the end, they will win. If he accidentally or greedily enters the cage with jelly beans or the witch's bonfire - he loses the game.
 
 
-![game photo](https://upload.wikimedia.org/wikipedia/en/thumb/8/86/Colossaladventure.gif/220px-Colossaladventure.gif)
+![game photo](https://spectatorau.imgix.net/content/uploads/2021/04/hansel-and-gretel-house.png?auto=compress,enhance,format&crop=faces,entropy,edges&fit=crop&w=820&h=550)
 
-![game photo](https://www.cnet.com/a/img/yMHdgrOukuC4wJJgFe-L09lgslE=/1200x675/2017/05/30/115cc8ca-9e31-4cf4-bc86-7a296cfd713e/screen-shot-2017-05-30-at-10-29-12-am.png)
+![game map](https://github.com/Milena002/BlueJ-Apps21-1/blob/master/app216-zuul/.idea/map.png)
 
 ## User Requirements (10 Marks)
 
